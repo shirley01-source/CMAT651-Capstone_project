@@ -1,10 +1,10 @@
 {
   "source": "UCI Machine Learning Repository, 2026-10-03",
-  "rows": 71515,
-  "columns": 39,
+  "rows": 69933,
+  "columns": 40,
   "outcome": "readmitted_30d = 1 if raw readmitted == '<30', else 0",
-  "outcome_mean": 0.0883,
+  "outcome_mean": 0.0901,
   "id_column": "patient_nbr, units are repeated in the raw file, only each patient's first encounter was kept",
-  "missing_values": "weight was dropped (~96% missing); race, payer_code, medical_specialty, admission_type were filled 'Unknown'; max_glu_serum and A1Cresult were filled 'Not measured'; diag_1, diag_2, diag_3 were filled 'Unknown'; ID codes were filled 'Unknown'; for Gender, 3 invalid rows were dropped",
-  "sha256": "d11154e1cd737632de84a99a68aaa0c397be10d2a1b41976184c6f6197f4a836"
+  "missing_values": "weight was dropped (~96% missing); race, payer_code, medical_specialty, admission_type were filled 'Unknown'; max_glu_serum and A1Cresult were filled 'Not measured'; diag_1, diag_2, diag_3 were filled 'Unknown'; ID codes were filled 'Unknown'; for Gender, 3 invalid rows were dropped; for age, we merged the younger age brackets into one (under 40); patients who died or went to hospice were dropped",
+  "sha256": "001d673ddc8fa905f14f150cf1aff63eee17d57b64cbed0d1f30678c098e8b46"
 }
